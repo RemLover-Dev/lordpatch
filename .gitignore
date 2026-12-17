@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+royalDump.txt
+royalDump_part*.txt
+royalDump_missing.txt
+patch.json
+changes.patch
+.patch_backups/

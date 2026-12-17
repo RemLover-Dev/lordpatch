@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lordpatch"
+version = "2.0.0"
+description = "Project context dumper (royalDump.txt), atomic patch applicator, interactive backup manager, and Git commit helper."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+lordpatch = "lordpatch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
